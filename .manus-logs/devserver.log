@@ -30,3 +30,43 @@
 [2026-09-01T22:51:30.877Z] VITE v7.3.6  ready in 411 ms
 [2026-09-01T22:51:30.877Z] ➜  Local:   http://localhost:5174/
 [2026-09-01T22:51:30.877Z] ➜  Network: http://169.254.0.21:5174/
+[2026-12-01T23:03:07.952Z] Starting dev server with command: pnpm run dev
+[2026-12-01T23:03:10.745Z] > honey-buzzy-product@1.0.0 dev /home/ubuntu/honey-buzzy-product
+[2026-12-01T23:03:10.745Z] > vite --host
+[2026-12-01T23:03:11.204Z] VITE v7.3.6  ready in 417 ms
+[2026-12-01T23:03:11.205Z] ➜  Local:   http://localhost:5173/
+[2026-12-01T23:03:11.205Z] ➜  Network: http://169.254.0.21:5173/
+[2026-12-01T23:03:16.073Z] ELIFECYCLE  Command failed.
+[2026-12-01T23:03:16.095Z] Dev server exited with code -1
+[2026-12-01T23:03:17.184Z] Starting dev server with command: pnpm run dev
+[2026-12-01T23:03:18.064Z] > honey-buzzy-product@1.0.0 dev /home/ubuntu/honey-buzzy-product
+[2026-12-01T23:03:18.064Z] > vite --host
+[2026-12-01T23:03:18.427Z] VITE v7.3.6  ready in 325 ms
+[2026-12-01T23:03:18.427Z] ➜  Local:   http://localhost:5173/
+[2026-12-01T23:03:18.428Z] ➜  Network: http://169.254.0.21:5173/
+[2026-12-01T23:03:19.187Z] ELIFECYCLE  Command failed.
+[2026-12-01T23:03:19.210Z] Dev server exited with code -1
+[2026-12-01T23:03:20.292Z] Starting dev server with command: pnpm run dev
+[2026-12-01T23:03:21.135Z] > honey-buzzy-product@1.0.0 dev /home/ubuntu/honey-buzzy-product
+[2026-12-01T23:03:21.135Z] > vite --host
+[2026-12-01T23:03:21.489Z] VITE v7.3.6  ready in 315 ms
+[2026-12-01T23:03:21.489Z] ➜  Local:   http://localhost:5173/
+[2026-12-01T23:03:21.489Z] ➜  Network: http://169.254.0.21:5173/
+[2026-12-01T23:25:03.487Z] 11:25:03 PM [vite] (client) hmr update /client/src/pages/Home.tsx, /client/src/index.css
+[2026-12-01T23:25:14.066Z] 11:25:14 PM [vite] (client) hmr update /client/src/index.css
+[2026-12-01T23:25:33.171Z] 11:25:33 PM [vite] (client) hmr update /client/src/index.css
+[2026-12-01T23:25:40.968Z] 11:25:40 PM [vite] (client) hmr update /client/src/index.css
+[2026-12-01T23:26:01.611Z] 11:26:01 PM [vite] (client) hmr update /client/src/index.css
+[2026-12-01T23:27:01.651Z] 11:27:01 PM [vite] (client) hmr update /client/src/index.css
+[2026-12-01T23:27:12.407Z] 11:27:12 PM [vite] vite.config.ts changed, restarting server...
+[2026-12-01T23:27:12.462Z] 11:27:12 PM [vite] (client) Re-optimizing dependencies because vite config has changed
+[2026-12-01T23:27:12.486Z] 11:27:12 PM [vite] server restarted.
+[2026-12-01T23:27:19.309Z] ELIFECYCLE  Command failed.
+[2026-12-01T23:27:19.333Z] Dev server exited with code -1
+[2026-12-01T23:27:20.418Z] Starting dev server with command: pnpm run dev
+[2026-12-01T23:27:21.318Z] > honey-buzzy-product@1.0.0 dev /home/ubuntu/honey-buzzy-product
+[2026-12-01T23:27:21.318Z] > vite --host
+[2026-12-01T23:27:21.724Z] VITE v7.3.6  ready in 364 ms
+[2026-12-01T23:27:21.724Z] ➜  Local:   http://localhost:5173/
+[2026-12-01T23:27:21.725Z] ➜  Network: http://169.254.0.21:5173/
+[2026-12-01T23:28:10.113Z] 11:28:10 PM [vite] (client) hmr update /client/src/index.css

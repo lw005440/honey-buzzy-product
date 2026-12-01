@@ -27,6 +27,7 @@ const productImage = "/assets/honey-buzzy-product.png";
 const heroBackdrop = "/assets/honey-buzzy-hero-studio.webp";
 const petalIllustration = "/assets/honey-buzzy-petal-illustration.webp";
 const brandSymbol = "/assets/honey-buzzy-symbol.webp";
+const productVideo = "/manus-storage/public/honey_buzzy_take_663bbebd.mp4";
 const unitPrice = DEMO_PRODUCT_PRICE;
 const maximumQuantity = 9;
 
@@ -260,7 +261,11 @@ export default function Home() {
               como usar <MoveRight size={18} />
             </button>
           </div>
-          <p className="hero-price">por <strong>R$ 52,99</strong> <span>· 150 ml</span></p>
+          <div className="hero-price" aria-label="Preço do produto: R$ 52,99 por 150 ml">
+            <span className="hero-price-label">preço do ritual</span>
+            <strong>R$ 52,99</strong>
+            <span className="hero-price-volume">150 ml</span>
+          </div>
           <div className="hero-note">
             <span className="tiny-sparkle">✦</span>
             <p>Para quem coleciona pequenos momentos de cuidado.</p>
@@ -292,6 +297,24 @@ export default function Home() {
             <strong>grátis</strong>
           </div>
           <p className="product-caption">feito para ficar<br />perto de você</p>
+        </div>
+      </section>
+
+      <section className="video-story" aria-labelledby="video-story-title">
+        <div className="video-story-copy">
+          <p className="eyebrow eyebrow-dark"><span /> um carinho em movimento</p>
+          <h2 id="video-story-title">Veja a<br /><em>Pétala Dourada.</em></h2>
+          <p>Um pedacinho do universo Honey Buzzy para você sentir a cor, a textura e o afeto do pote antes de começar o seu ritual.</p>
+          <button className="text-button" onClick={() => scrollToSection("produto")}>
+            conhecer o pote <MoveRight size={18} />
+          </button>
+        </div>
+        <div className="video-story-frame">
+          <video controls playsInline preload="metadata" aria-label="Vídeo demonstrativo do produto Pétala Dourada">
+            <source src={productVideo} type="video/mp4" />
+            Seu navegador não consegue reproduzir este vídeo.
+          </video>
+          <span className="video-story-stamp">Pétala<br />Dourada<br /><i>✦</i></span>
         </div>
       </section>
 
